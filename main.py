@@ -1,21 +1,4 @@
-# ============================================================
-# FINAL PROJECT UAS
-# SISTEM ANTRIAN RUMAH SAKIT
-#
-# Struktur Data:
-# 1. Hash Map (Dictionary)
-# 2. Queue (deque)
-# 3. Stack (list)
-#
-# Algoritma:
-# 1. Quick Sort
-# 2. Binary Search
-#
-# Database:
-# CSV File
-#
-# Author: Nama Kamu
-# ============================================================
+#TUGAS UAS STRUKTUR DATA
 
 import csv
 import os
